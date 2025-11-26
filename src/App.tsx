@@ -1,35 +1,18 @@
-import { useState } from 'react'
-import reactLogo from './assets/img/react.svg'
-import viteLogo from './assets/img/vite.svg'
 import Header from './components/Header/Header'
+import Footer from './components/Footer/Footer'
+import { Outlet } from 'react-router'
+import Breadcrumbs from './components/Others/Breadcrumbs/Breadcrumbs'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
     <Header></Header>
-    <main className='bg-blue-50'>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <div className="text-xl font-medium text-black dark:text-white">ChitChat</div>
-      <p className="text-gray-500 dark:text-gray-400">You have a new message!</p>
+    <main className='bg-gray-50 min-h-(--content-height) px-5'>
+      <Breadcrumbs></Breadcrumbs>
+      <Outlet/>
     </main>
+    <Footer></Footer>
     </>
   )
 }

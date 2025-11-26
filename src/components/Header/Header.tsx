@@ -1,53 +1,40 @@
 import logo from "../../assets/img/logo.svg";
+import NavMobile from "./NavMobile";
 
+export type TNavbarLink = {
+  title: string,
+  href: string
+}
 export default function Header () {
+  const navbarLinks: TNavbarLink[] = [
+    { title: 'Home', href: '/' },
+    { title: 'Contracts', href: '/contracts' },
+    { title: 'About', href: '#' },
+    { title: 'Settings', href: '#' },
+    
+  ]
   return (
-  <header className="bg-gray-300 shadow-sm">
-  <div className="max-w-7xl mx-4 px-4 sm:px-4 lg:px-6 py-0">
-    <div className="flex justify-between h-16 items-center">
+  <header className="bg-gray-100 shadow-sm">
+  <div className="mx-4 px-4 sm:px-4 lg:px-6 py-0">
+    <div className="flex justify-between h-(--header-height) items-center">
       
       {/* <!-- Logo --> */}
       <div className="flex justify-between items-center">
-        
-        <a href="/" className="flex justify-between items-center font-semibold text-blue-600 pr-3 border-r-gray-700 border-r-2">
+        <a href="/" className="flex justify-between items-center font-semibold text-blue-600 pr-3 border-r-2 border-r-gray-500">
             <img src={logo} alt="axpo-s logo" className="align-middle" />
         </a>
       </div>
       
 
       {/* <!-- Desktop Navigation --> */}
-      <nav className="hidden md:flex space-x-8">
-        <a href="#" className="text-gray-700 hover:text-blue-600">Home</a>
-        <a href="#" className="text-gray-700 hover:text-blue-600">Services</a>
-        <a href="#" className="text-gray-700 hover:text-blue-600">About</a>
-        <a href="#" className="text-gray-700 hover:text-blue-600">Contact</a>
+      <nav className="hidden md:flex space-x-4">
+        {navbarLinks.map((link) => <a href={link.href} className="text-gray-700 hover:text-blue-600">{link.title}</a> )}
       </nav>
-
-      {/* <!-- Mobile Button --> */}
-      <button 
-        id="menu-btn"
-        className="md:hidden text-gray-700 focus:outline-none"
-      >
-        {/* <!-- Hamburger Icon --> */}
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-7 w-7" fill="none"
-             viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-      </button>
+      {/* Mobile Navigation */}
+      <NavMobile links={navbarLinks}></NavMobile>
+      
     </div>
   </div>
-
-  {/* <!-- Mobile Menu --> */}
-  <nav 
-    id="mobile-menu"
-    className="md:hidden hidden flex-col space-y-2 px-4 pb-4 bg-white shadow-sm"
-  >
-    <a href="#" className="block text-gray-700 hover:text-blue-600">Home</a>
-    <a href="#" className="block text-gray-700 hover:text-blue-600">Services</a>
-    <a href="#" className="block text-gray-700 hover:text-blue-600">About</a>
-    <a href="#" className="block text-gray-700 hover:text-blue-600">Contact</a>
-  </nav>
 </header>
 
   );

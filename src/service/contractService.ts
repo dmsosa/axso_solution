@@ -85,6 +85,20 @@ export const CONTRACTS: IContract[] = [
   CONTRACT_6,
 ];
 
+export async function fetchContractById(id: number, delay=1500, shouldFail=false): Promise<IContract> {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      if (shouldFail) {
+        reject(new Error("Failed to fetch contract data."));
+        return;
+      }
+      const result = CONTRACTS.filter((c) => c.id === id);
+      resolve(result[0]);
+      return;
+    }, (delay));
+  })
+}
+
 export async function getContracts(delay = 1500): Promise<IContract[]> {
   return new Promise(resolve => {
     setTimeout(() => resolve(CONTRACTS), delay);

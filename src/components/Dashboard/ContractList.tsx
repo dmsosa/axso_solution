@@ -1,5 +1,5 @@
-import type { IContract } from "../../data/contractData";
-import ContractCard from "../ContractCard";
+import type { IContract } from "../../service/contractService";
+import ContractCard from "./ContractCard";
 
 
 interface IContractListProps {

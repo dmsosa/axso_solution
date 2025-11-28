@@ -1,4 +1,4 @@
-import type { IContract } from "../data/contractData";
+import type { IContract } from "../../service/contractService";
 
 
 interface IContractCardProps {
@@ -36,13 +36,8 @@ export default function ContractCard ({ contract }: IContractCardProps ) {
         </p>
 
         <p>
-          <span className="font-medium">Start:</span>{" "}
-          {contract.startDate.toLocaleDateString()}
-        </p>
-
-        <p>
-          <span className="font-medium">End:</span>{" "}
-          {contract.endDate.toLocaleDateString()}
+          <span className="font-medium">Period:</span>{" "}
+          {`${contract.startDate.toLocaleDateString()} - ${contract.endDate.toLocaleDateString()}`}
         </p>
       </div>
     </div>

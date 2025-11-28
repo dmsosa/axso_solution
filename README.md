@@ -1,73 +1,97 @@
-# React + TypeScript + Vite
+# axso_etrm_frontend_coding_challenge
+axso_etrm_frontend_coding_challenge solution
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Coding Challenge Requirements
+Descripción
 
-Currently, two official plugins are available:
+Overview
+Build a responsive “Contract Onboarding” page based on the provided reference image. Implement an accessible, reusable accordion component that toggles expand/collapse when clicking the red chevron/arrow. Render this accordion component two times on the page, each showing a contract summary block.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+You may use any frontend stack. Blazor is preferred
 
-## React Compiler
+Requirements
+Header with logo and page title “Contract Onboarding”
+Section title: “Contract Summary”
+Reusable Accordion component:
+Props: Title, ChildContent (or equivalent)
+Toggle expand/collapse by clicking the red chevron button
+Used 2 times, each labeled “Overview”
+Accordion content (when expanded) shows:
+Contract Type: “Existing Client – New Business”
+Commodity: “Power”
+Country: “France” + flag icon from /icons
+Signature Date: “26/04/2023”
+Period: “01/01/2023 – 31/12/2027”
+Responsiveness
+Desktop (≥1200px): two-column grid of 2 accordions (2x1)
+Tablet (~768–1199px): two columns if space allows; otherwise one column
+Mobile (≤767px): single column; content stacks cleanly; no horizontal scroll
+Visual cues
+Light page background; white/very light accordion surface with subtle border
+Chevron arrow in red; rotates to indicate expanded/collapsed
+Labels slightly bolder than values; consistent spacing
+Acceptance Criteria
+Page shows header with logo + title and “Contract Summary”
+2 instances of the same Accordion component rendered
+Truncate overflowing text (with ellipsis “…”) and provide the complete value in a tooltip on hover
+Clicking the chevron expands/collapses; chevron indicates state change
+Expanded content includes all five fields with correct values and flag icon
+Desktop: 2-column grid; Mobile: 1-column; no layout breakage
+Specs
+Descripción
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Fonts
+Header ("Contract Onboarding")
+color: var(--text-highlight, #1F1F1F);
 
-## Expanding the ESLint configuration
+/* Heading/Lucida Console/H3 */
+font-family: "Lucida Console";
+font-size: 36px;
+font-style: normal;
+font-weight: 300;
+line-height: 110%; /* 39.6px */
+letter-spacing: -0.36px;
+Section Title ("Contract summary")
+color: var(--text-primary, #3D3D3D);
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+/* Title/M-bold */
+font-family: "Lucida Console";
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 120%; /* 24px */
+letter-spacing: -0.2px;
+Section Title ("Overview")
+color: var(--text-primary, #3D3D3D);
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+/* Title/S-bold */
+font-family: "Lucida Console";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: 24px; /* 150% */
+Component
+Style
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+background: var(--surface, #F8F8F8);
+Font bold:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+color: var(--text-primary, #3D3D3D);
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+/* Body/M-bold */
+font-family: "Open Sans";
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: 24px; /* 171.429% */
+letter-spacing: -0.14px;
+Font regular:
+color: var(--text-primary, #3D3D3D);
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+/* Body/M-reg */
+font-family: "Open Sans";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 171.429% */
+letter-spacing: -0.14px;

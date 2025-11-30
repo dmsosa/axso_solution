@@ -12,7 +12,7 @@ export default function Breadcrumbs() {
     <nav className="flex justify-start items-center space-x-2 my-2 mx-auto">
       {uniqueTabs.map((tab, index) => {
         const tabName = tab.charAt(0).toUpperCase() + tab.slice(1);
-        const href = tab === 'home' ? '/' : `${tab}`;
+        const href = tab === 'home' ? '/' : `/${tab}`;
         if (index === uniqueTabs.length - 1) {
           return <a href={href} className="text-blue-400 text-lg text-bold cursor-pointer hover:text-blue-500 rounded p-1 hover:bg-blue-200 transition-colors">{tabName}</a>
         } else {

@@ -21,7 +21,7 @@ export default function NavMobile ({ links } : { links: TNavbarLink[] }) {
         {/* <!-- Mobile Menu --> */}
         <nav 
             id="nav-mobile"
-            className={`absolute top-full right-1 flex-col space-y-2 px-4 pb-4 bg-white shadow-sm ${active ? 'flex':'hidden'}`}
+            className={`absolute top-full right-1 flex-col space-y-2 px-4 pb-4 bg-white shadow-sm leading-[-110%] tracking-[-0.36px] ${active ? 'flex':'hidden'}`}
         >
             {links.map((link) => <a href={link.href} className="text-gray-700 hover:text-blue-600 not-first:border-t-1 not-first:border-t-gray-400 pt-2 z-9999">{link.title}</a> )}
         </nav>

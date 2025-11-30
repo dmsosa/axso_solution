@@ -16,7 +16,7 @@ export default function Header () {
   return (
   <header className="bg-gray-100 shadow-sm">
   <div className="mx-4 px-4 sm:px-4 lg:px-6 py-0">
-    <div className="flex justify-between h-(--header-height) items-center">
+    <div className="flex justify-between h-(--header-height) items-center leading-[-110%] tracking-[-0.36px]">
       
       {/* <!-- Logo --> */}
       <div className="flex justify-between items-center">

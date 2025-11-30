@@ -2,7 +2,7 @@ import DropdownComponent from "../components/Others/DropdownComponent/DropdownCo
 import ContractList from "../components/Dashboard/ContractList";
 import { CONTRACTS } from "../service/contractService";
 
-export default function ContractsSummary() {
+export default function AllContracts() {
   return (
         <section className="bg-white shadow-sm border border-gray-100 p-6">
             <h2 className="text-lg font-semibold text-gray-800 mb-3">

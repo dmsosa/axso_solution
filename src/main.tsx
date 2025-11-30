@@ -4,8 +4,9 @@ import App from './App.tsx';
 import "./assets/css/tailwind.css";
 import { BrowserRouter, Route, Routes } from 'react-router';
 import DashboardHome from './routes/Home.tsx';
-import ContractsSummary from './routes/ContractsSummary.tsx';
-import ContractMenu from './components/Dashboard/ContractMenu.tsx';
+import AllContracts from './routes/AllContracts.tsx';
+import "flag-icons/css/flag-icons.min.css";
+import SingleContract from './routes/SingleContract.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -13,8 +14,8 @@ createRoot(document.getElementById('root')!).render(
     <Routes>
       <Route element={<App></App>}>
         <Route path='/' index element={<DashboardHome/>}></Route>
-        <Route path='/contracts' element={<ContractsSummary/>}></Route>
-        <Route path='/contracts/:id' element={<ContractMenu/>}></Route>
+        <Route path='/contracts' element={<AllContracts/>}></Route>
+        <Route path='/contracts/:id' element={<SingleContract/>}></Route>
       </Route>
     </Routes>
     </BrowserRouter>

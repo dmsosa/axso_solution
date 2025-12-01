@@ -21,7 +21,7 @@ export default function SingleContract ( ) {
     <SkeletonContractCard/>
     :
     contract &&
-    <div className="bg-white shadow-sm rounded-xl p-5 border border-gray-100 hover:shadow-md transition relative z-9999 hover:bg-blue-200">
+    <div className="bg-white shadow-sm rounded-xl p-5 border border-gray-100 hover:shadow-md transition relative max-w-[60%] mx-auto min-w-[300px]">
       <div className="flex justify-between items-center mb-3">
         <h2 className="text-lg font-semibold text-gray-800">Contract #{contract.id}</h2>
         <span className="px-2 py-1 rounded-md text-xs font-medium bg-blue-100 text-blue-600">
@@ -36,7 +36,7 @@ export default function SingleContract ( ) {
         </div>
         <div>
           <span className="font-medium single-line">Commodity:</span>
-          <p className="max-w-[80%] truncate">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque odit obcaecati nesciunt! Ad dicta et quis nisi. Ratione minima impedit officiis reiciendis, fuga magni debitis deleniti, vel labore ipsam natus.</p>
+          <p className="max-w-[80%]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque odit obcaecati nesciunt! Ad dicta et quis nisi. Ratione minima impedit officiis reiciendis, fuga magni debitis deleniti, vel labore ipsam natus.</p>
         </div>
         <div>
           <span className="font-medium">Country:</span>{" "}

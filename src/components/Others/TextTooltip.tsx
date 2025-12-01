@@ -17,7 +17,6 @@ export function Tooltip({
   placement = "top",
   delay = 200,
   className = "",
-  tooltipClassName = ""
 }: TooltipProps) {
   const [open, setOpen] = useState(false);
   const showTimeout = useRef<number | null>(null);
@@ -68,10 +67,10 @@ export function Tooltip({
 
   // arrow orientation classes
   const arrowClasses: Record<Placement, string> = {
-    top: "top-full left-1/2 -translate-x-1/2 translate-y-[20%]",
-    bottom: "bottom-full left-1/2 -translate-x-1/2 -translate-y-[150%]",
-    left: "left-full top-1/2 -translate-y-1/2 translate-x-1",
-    right: "right-full top-1/2 -translate-y-1/2 -translate-x-1",
+    top: "top-full left-1/2 -translate-x-1/2 -translate-y-1",
+    bottom: "bottom-full left-1/2 -translate-x-1/2 translate-y-1",
+    left: "left-full top-1/2 -translate-y-1/2 -translate-x-1",
+    right: "right-full top-1/2 -translate-y-1/2 translate-x-1",
   };
 
   return (
@@ -93,22 +92,15 @@ export function Tooltip({
         aria-hidden={!open}
         className={`
           pointer-events-none
-          absolute z-99999
+          absolute z-999999
+          px-3 py-1.5 text-xs rounded-md shadow-lg
+            bg-gray-800 text-white
           ${posClasses[placement]}
           ${open ? "opacity-100 visible" : "opacity-0 invisible"}
           transition-opacity duration-150
         `}
       >
-        <span
-          className={`
-            px-3 py-1.5 text-xs rounded-md shadow-lg
-            bg-gray-800 text-white
-            ${tooltipClassName}
-          `}
-        >
           {content}
-        </span>
-
         {/* Arrow */}
         <span
           className={`

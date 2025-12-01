@@ -26,8 +26,9 @@ export default function ContractCard ({ contract }: IContractCardProps ) {
         </div>
         <div>
           <span className="font-medium single-line">Commodity:</span>
-          <Tooltip content={contract.commodity} placement="bottom">
-            <p className="max-w-[80%] truncate">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque odit obcaecati nesciunt! Ad dicta et quis nisi. Ratione minima impedit officiis reiciendis, fuga magni debitis deleniti, vel labore ipsam natus.</p>
+          <Tooltip content={contract.commodity}
+          placement="bottom">
+            <p className="max-w-[90%] truncate">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque odit obcaecati nesciunt! Ad dicta et quis nisi. Ratione minima impedit officiis reiciendis, fuga magni debitis deleniti, vel labore ipsam natus.</p>
           </Tooltip>
         </div>
         <div>

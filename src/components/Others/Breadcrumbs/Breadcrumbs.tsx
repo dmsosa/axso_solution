@@ -9,7 +9,7 @@ export default function Breadcrumbs() {
   const uniqueTabs = tabArray.filter((name, index) => tabArray.indexOf(name) === index);
   console.log(tabArray, uniqueTabs)
   return (
-    <nav className="flex justify-start items-center space-x-2 my-2 mx-auto">
+    <nav className="flex justify-start items-center px-2 my-2 mx-auto">
       {uniqueTabs.map((tab, index) => {
         const tabName = tab.charAt(0).toUpperCase() + tab.slice(1);
         const href = tab === 'home' ? '/' : `/${tab}`;

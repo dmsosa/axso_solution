@@ -8,7 +8,7 @@ function App() {
   return (
     <>
     <Header></Header>
-    <main className='bg-gray-50 min-h-(--content-height) px-5'>
+    <main className='bg-gray-50 min-h-(--content-height)'>
       <Breadcrumbs></Breadcrumbs>
       <Outlet/>
     </main>

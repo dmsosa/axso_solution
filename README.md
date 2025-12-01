@@ -1,11 +1,14 @@
 # axso_etrm_frontend_coding_challenge
 axso_etrm_frontend_coding_challenge solution
 
-Coding Challenge Requirements
-Descripción
+Coding Challenge Solution:
 
-Overview
-Build a responsive “Contract Onboarding” page based on the provided reference image. Implement an accessible, reusable accordion component that toggles expand/collapse when clicking the red chevron/arrow. Render this accordion component two times on the page, each showing a contract summary block.
+Objetive:
+A responsive “Contract Onboarding” page based on the provided reference image. Implement an accessible, reusable accordion component that toggles expand/collapse when clicking the red chevron/arrow. Render this accordion component two times on the page, each showing a contract summary block.
+
+During building the solution, I made to variants, one with React and another with Blazor.
+Also this solution has two implementations, one in which [REST Countries API](https://restcountries.com/) is used, and another where [Flag Icons](https://flagicons.lipis.dev/) is used for the fetching of country flags.
+
 
 You may use any frontend stack. Blazor is preferred
 

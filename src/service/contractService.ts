@@ -2,7 +2,7 @@ export interface IContract {
     id: number;
     type: 'New Client' | 'Existing Client';
     business: 'New Business' | 'Previous Business';
-    commodity: 'power' | 'local' | 'remote';
+    commodity: string;
     signatureDate: Date;
     country: 'france' | 'spain' | 'switzerland';
     startDate: Date;
@@ -13,7 +13,7 @@ export const CONTRACT_1: IContract = {
   id: 1,
   type: 'New Client',
   business: 'New Business',
-  commodity: 'power',
+  commodity: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
   signatureDate: new Date('2024-01-12'),
   country: 'france',
   startDate: new Date('2024-02-01'),
@@ -24,7 +24,7 @@ export const CONTRACT_2: IContract = {
   id: 2,
   type: 'Existing Client',
   business: 'Previous Business',
-  commodity: 'local',
+  commodity: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
   signatureDate: new Date('2023-11-05'),
   country: 'spain',
   startDate: new Date('2023-12-01'),
@@ -35,7 +35,7 @@ export const CONTRACT_3: IContract = {
   id: 3,
   type: 'New Client',
   business: 'New Business',
-  commodity: 'remote',
+  commodity: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
   signatureDate: new Date('2024-03-20'),
   country: 'switzerland',
   startDate: new Date('2024-04-01'),
@@ -46,7 +46,7 @@ export const CONTRACT_4: IContract = {
   id: 4,
   type: 'Existing Client',
   business: 'New Business',
-  commodity: 'power',
+  commodity: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
   signatureDate: new Date('2023-09-15'),
   country: 'france',
   startDate: new Date('2023-10-01'),
@@ -57,7 +57,7 @@ export const CONTRACT_5: IContract = {
   id: 5,
   type: 'New Client',
   business: 'Previous Business',
-  commodity: 'local',
+  commodity: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
   signatureDate: new Date('2024-02-10'),
   country: 'spain',
   startDate: new Date('2024-03-01'),
@@ -68,7 +68,7 @@ export const CONTRACT_6: IContract = {
   id: 6,
   type: 'Existing Client',
   business: 'Previous Business',
-  commodity: 'remote',
+  commodity: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
   signatureDate: new Date('2023-07-25'),
   country: 'switzerland',
   startDate: new Date('2023-08-01'),

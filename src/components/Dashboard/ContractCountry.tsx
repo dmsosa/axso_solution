@@ -1,7 +1,7 @@
 import type { TCountry } from "../../service/contractService";
 import { useEffect, useState } from "react";
 import { fetchCountryCode } from "../../service/countryService";
-import { SimpleSpinner } from "../Others/Spinners/SimpleSpinner";
+import ComplexSpinner from "../Others/Spinners/ComplexSpinner";
 
 
 interface IContractCountryProps {
@@ -18,7 +18,7 @@ export default function ContractCountry ({ country }: IContractCountryProps ) {
         setCode(c.code);
       })
       .catch((err) => console.log(err))
-      .finally(() => setLoading(true));
+      .finally(() => setLoading(false));
 
     }, []);
   return (
@@ -26,7 +26,7 @@ export default function ContractCountry ({ country }: IContractCountryProps ) {
         <span className="font-medium">Country:</span>{" "}
         <div className="flex justify-start items-center gap-2">
         <span className="max-w-[80%] truncate">{country.charAt(0).toUpperCase() + country.slice(1)}</span>
-        { loading ? <SimpleSpinner colorClass="text-blue-500"></SimpleSpinner> : 
+        { loading ? <ComplexSpinner size={16} ></ComplexSpinner> : 
         countryCode ?
         // Fallback value
         <span className={`fi fi-${countryCode}`}></span>

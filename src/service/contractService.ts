@@ -1,10 +1,11 @@
+export type TCountry = 'france' | 'spain' | 'switzerland';
 export interface IContract {
     id: number;
     type: 'New Client' | 'Existing Client';
     business: 'New Business' | 'Previous Business';
     commodity: string;
     signatureDate: Date;
-    country: 'france' | 'spain' | 'switzerland';
+    country: TCountry;
     startDate: Date;
     endDate: Date;
 }

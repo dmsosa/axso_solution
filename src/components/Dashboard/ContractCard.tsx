@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import type { IContract } from "../../service/contractService";
 import { Tooltip } from "../Others/TextTooltip";
+import ContractCountry from "./ContractCountry";
 
 
 interface IContractCardProps {
@@ -31,13 +32,7 @@ export default function ContractCard ({ contract }: IContractCardProps ) {
             <p className="max-w-[90%] truncate">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque odit obcaecati nesciunt! Ad dicta et quis nisi. Ratione minima impedit officiis reiciendis, fuga magni debitis deleniti, vel labore ipsam natus.</p>
           </Tooltip>
         </div>
-        <div>
-          <span className="font-medium">Country:</span>{" "}
-          <div className="flex justify-start items-center gap-2">
-            <span className="max-w-[80%] truncate">{contract.country.charAt(0).toUpperCase() + contract.country.slice(1)}</span>
-            <span className="fi fi-ax"></span>
-          </div>
-        </div>
+        <ContractCountry country={contract.country}></ContractCountry>
         <div>
           <span className="font-medium single-line">Signature:</span>
           <p className="max-w-[80%] truncate">{contract.signatureDate.toLocaleDateString()}</p>

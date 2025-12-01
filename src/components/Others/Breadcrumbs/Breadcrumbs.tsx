@@ -7,7 +7,6 @@ export default function Breadcrumbs() {
   tabArray = tabArray.map((tab) => tab.length < 1 ? 'home' : tab );
   //remove duplicates
   const uniqueTabs = tabArray.filter((name, index) => tabArray.indexOf(name) === index);
-  console.log(tabArray, uniqueTabs)
   return (
     <nav className="flex justify-start items-center px-2 my-2 mx-auto">
       {uniqueTabs.map((tab, index) => {

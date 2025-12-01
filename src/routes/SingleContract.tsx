@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation, useParams } from "react-router";
 import { fetchContractById, type IContract } from "../service/contractService";
+import ContractCountry from "../components/Dashboard/ContractCountry";
 
 
 
@@ -38,13 +39,7 @@ export default function SingleContract ( ) {
           <span className="font-medium single-line">Commodity:</span>
           <p className="max-w-[80%]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque odit obcaecati nesciunt! Ad dicta et quis nisi. Ratione minima impedit officiis reiciendis, fuga magni debitis deleniti, vel labore ipsam natus.</p>
         </div>
-        <div>
-          <span className="font-medium">Country:</span>{" "}
-          <div className="flex justify-start items-center gap-2">
-            <span className="max-w-[80%] truncate">{contract.country.charAt(0).toUpperCase() + contract.country.slice(1)}</span>
-            <span className="fi fi-ax"></span>
-          </div>
-        </div>
+        <ContractCountry country={contract.country}></ContractCountry>
         <div>
           <span className="font-medium single-line">Signature:</span>
           <p className="max-w-[80%] truncate">{contract.signatureDate.toLocaleDateString()}</p>
@@ -60,7 +55,7 @@ export default function SingleContract ( ) {
 
 function SkeletonContractCard() {
   return (
-    <div className="w-full max-w-md rounded-lg border p-4 shadow-sm bg-white dark:bg-neutral-900 animate-pulse">
+    <div className="w-full max-w-md mx-auto rounded-lg border p-4 shadow-sm bg-white dark:bg-neutral-900 animate-pulse">
       {/* Header */}
       <div className="flex justify-between mb-4">
         <div className="h-4 w-24 bg-neutral-300 dark:bg-neutral-700 rounded"></div>

@@ -18,7 +18,7 @@ export default function ContractCountry ({ country }: IContractCountryProps ) {
         setCode(c.code);
       })
       .catch((err) => console.log(err))
-      .finally(() => setLoading(false));
+      .finally(() => setLoading(true));
 
     }, []);
   return (
@@ -26,7 +26,7 @@ export default function ContractCountry ({ country }: IContractCountryProps ) {
         <span className="font-medium">Country:</span>{" "}
         <div className="flex justify-start items-center gap-2">
         <span className="max-w-[80%] truncate">{country.charAt(0).toUpperCase() + country.slice(1)}</span>
-        { loading ? <SimpleSpinner></SimpleSpinner> : 
+        { loading ? <SimpleSpinner colorClass="text-blue-500"></SimpleSpinner> : 
         countryCode ?
         // Fallback value
         <span className={`fi fi-${countryCode}`}></span>
